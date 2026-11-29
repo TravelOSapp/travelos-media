@@ -28,7 +28,7 @@
     color:#1a1208;background:linear-gradient(135deg,var(--gold2),var(--gold));padding:16px 18px;border-radius:18px;
     box-shadow:0 10px 30px rgba(212,162,76,.25)}
   .cta small{display:block;font-weight:600;font-size:13px;opacity:.75;margin-top:2px}
-  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px}
+  .grid{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:26px}
   .tile{position:relative;display:block;aspect-ratio:3/4;border-radius:18px;overflow:hidden;text-decoration:none;color:#fff;
     border:1px solid rgba(212,162,76,.35);background:var(--card);transition:transform .15s}
   .tile:active{transform:scale(.97)}
@@ -37,7 +37,8 @@
   .tile .lbl{position:absolute;right:10px;left:10px;bottom:10px;z-index:1;font-weight:800;font-size:16px;line-height:1.15;text-shadow:0 2px 8px rgba(0,0,0,.7)}
   .tile .lbl small[dir=ltr]{text-align:right}
   .tile .lbl small{display:block;font-weight:600;font-size:11.5px;color:var(--gold2);margin-top:3px}
-  .grid .last{grid-column:2}
+  .grid .tile{grid-column:span 2}
+  .grid .tile:nth-child(4){grid-column:2 / span 2}
   footer{text-align:center;margin-top:28px;font-size:12.5px;color:var(--muted)}
   footer a{color:var(--gold);text-decoration:none}
   @media (max-width:380px){.tile .lbl{font-size:14px}}
@@ -62,10 +63,9 @@
     <a class="tile" href="https://www.instagram.com/travelos_app/"><img src="img/instagram.jpg?v=2" alt=""><span class="lbl">Instagram<small dir="ltr">@travelos_app</small></span></a>
     <a class="tile" href="https://www.tiktok.com/@travelos.app"><img src="img/tiktok.jpg?v=2" alt=""><span class="lbl">TikTok<small dir="ltr">@travelos.app</small></span></a>
     <a class="tile" href="https://www.facebook.com/profile.php?id=61596649124901"><img src="img/facebook.jpg?v=2" alt=""><span class="lbl">Facebook<small>Travelos app</small></span></a>
-    <a class="tile" href="https://travelos-app.com"><img src="img/site.jpg?v=2" alt=""><span class="lbl">האתר שלנו<small>לכל הפרטים</small></span></a>
   </nav>
 
-  <footer>© TravelOS · <a href="https://travelos-app.com">travelos-app.com</a></footer>
+  <footer>© TravelOS</footer>
 </div>
 </body>
 </html>
